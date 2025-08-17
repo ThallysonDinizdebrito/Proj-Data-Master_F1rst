@@ -1,0 +1,1 @@
+# Valores fixos por ambiente (dev)

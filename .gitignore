@@ -1,0 +1,6 @@
+*.tfstate
+*.tfstate.backup
+.terraform/
+infra/functions/local.settings.json
+terraform.tfvars
+terraform.tfstate

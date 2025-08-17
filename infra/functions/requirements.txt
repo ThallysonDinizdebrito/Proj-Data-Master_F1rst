@@ -1,0 +1,4 @@
+azure-functions==1.18.0
+azure-storage-file-datalake
+faker
+azure-storage-file-datalake
